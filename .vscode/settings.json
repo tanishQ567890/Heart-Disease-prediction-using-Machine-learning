@@ -1,0 +1,26 @@
+{
+    "cSpell.words": [
+        "chol",
+        "cividis",
+        "coolwarm",
+        "downsloping",
+        "exang",
+        "histplot",
+        "kagglehub",
+        "neumerical",
+        "oldpeak",
+        "proba",
+        "probs",
+        "redwankarimsony",
+        "restecg",
+        "reversable",
+        "thal",
+        "Thalassemia",
+        "thalch",
+        "trestbps",
+        "upsloping",
+        "xticks"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}
