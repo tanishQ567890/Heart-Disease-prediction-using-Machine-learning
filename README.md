@@ -200,33 +200,3 @@ demo.launch(share=True)   # generates a public gradio.live URL
   }
 }
 
-## Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Language | Python 3.10+ |
-| ML Framework | scikit-learn |
-| Data Processing | pandas, numpy |
-| Model Persistence | joblib |
-| Web Framework | Flask |
-| Frontend | HTML5, Bootstrap 5, Vanilla JS |
-| Alternative UI | Gradio |
-| Visualization | matplotlib, seaborn |
-| Notebook | Jupyter |
-
-## Future Improvements
-
-- [ ] Add SHAP explainability charts to show feature importance per prediction
-- [ ] Hyperparameter tuning with GridSearchCV for better accuracy
-- [ ] Deploy to cloud (Hugging Face Spaces for Gradio, Render/Railway for Flask)
-- [ ] Add patient history tracking with a database
-- [ ] Mobile-responsive improvements
-- [ ] Add more models (XGBoost, LightGBM)
-
-## Disclaimer
-
->  **This application is strictly for educational and research purposes.**
-> It is **not** a substitute for professional medical advice, diagnosis, or treatment.
-> Always consult a qualified healthcare provider for any medical concerns.
-
-*Made with  and Python*
